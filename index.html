@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neighborhood Preparedness Program</title>
+<meta name="description" content="Our neighborhood's simple, quarter-by-quarter plan to get prepared together. Quarter 1: Water.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231673b5' d='M12 2C8 7 5 10.5 5 14a7 7 0 0 0 14 0c0-3.5-3-7-7-12z'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#0b3b5c;--blue:#1673b5;--sky:#e6f2fb;--teal:#0f8b8d;--teal-d:#0a5f60;--mint:#e4f5f1;--sun:#f4a52a;--sun-d:#8a5a00;--sand:#fff6e6;--coral:#d9534f;--coral-d:#a3302c;--rose:#fdecea;--ink:#22313f;--muted:#5b6b78;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Inter","Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);font-size:17px;line-height:1.55;background:#f7fafc}
+h1,h2,h3{font-family:"Poppins",system-ui,sans-serif;line-height:1.2}
+a{color:var(--blue);font-weight:600}
+img{max-width:100%;display:block}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+b{font-weight:700}
+
+/* hero */
+.hero{background:linear-gradient(130deg,var(--navy),var(--blue) 70%,#3aa0d8);color:#fff;position:relative;overflow:hidden;padding:34px 0 30px}
+.hero::after{content:"";position:absolute;right:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero .wrap{position:relative;z-index:1}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;opacity:.85;display:flex;align-items:center;gap:8px}
+.kicker svg{width:22px;height:22px}
+.hero h1{font-size:30px;margin:8px 0 10px}
+.hero p{max-width:640px;opacity:.95}
+.hero .tag{font-family:Poppins,sans-serif;color:#ffd27a;font-weight:600;font-size:19px;margin-top:6px}
+.road{margin-top:20px;background:rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;max-width:640px}
+.road strong{display:block;font-size:15px;margin-bottom:8px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dots i{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.28);display:block}
+.dots i.on{background:#ffd27a;box-shadow:0 0 0 3px rgba(255,210,122,.35)}
+.road small{display:block;margin-top:8px;font-size:14px;opacity:.9}
+
+main{padding:22px 0 10px}
+.qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.qhead h2{font-size:26px;color:var(--navy)}
+.now{background:#ffe7b8;color:var(--sun-d);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border-radius:20px;padding:3px 10px}
+.lead{color:var(--muted);margin-bottom:14px}
+
+.card{border-radius:16px;padding:18px;margin-bottom:16px}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.num{width:32px;height:32px;border-radius:50%;color:#fff;font-family:Poppins,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.sec-h h3{font-size:20px}
+.s1{background:var(--sky)}.s1 .num{background:var(--blue)}.s1 h3{color:var(--navy)}
+.s2{background:var(--mint)}.s2 .num{background:var(--teal)}.s2 h3{color:var(--teal-d)}
+.s3{background:var(--sand)}.s3 .num{background:var(--sun)}.s3 h3{color:var(--sun-d)}
+.s4{background:var(--rose)}.s4 .num{background:var(--coral)}.s4 h3{color:var(--coral-d)}
+
+.eq{background:#fff;border-radius:12px;padding:14px;text-align:center;font-family:Poppins,sans-serif;font-weight:600;color:var(--navy);font-size:16px}
+.eq .big{display:inline-block;margin-top:6px;background:var(--blue);color:#fff;border-radius:8px;padding:2px 12px;font-size:24px;font-weight:700}
+.eq .min{display:block;margin-top:10px;font-family:Inter,sans-serif;font-size:14px;font-weight:700;background:#ffe7b8;border-radius:8px;padding:5px 8px}
+
+.check{list-style:none;margin-top:12px}
+.check li{position:relative;padding-left:34px;margin-bottom:10px}
+.check li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:6px;background:#fff;border:2px solid var(--blue)}
+.check li::after{content:"";position:absolute;left:7px;top:6px;width:6px;height:11px;border:solid var(--blue);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.s2 .check li::before{border-color:var(--teal)}.s2 .check li::after{border-color:var(--teal)}
+
+.prod{background:#fff;border-radius:14px;padding:14px;margin-top:12px;display:flex;gap:14px;align-items:center}
+.prod img{width:96px;height:120px;object-fit:contain;flex:none}
+.prod.big img{width:110px;height:150px}
+.prod h4{font-family:Poppins,sans-serif;font-size:18px;color:var(--navy);line-height:1.2}
+.s2 .prod h4{color:var(--teal-d)}
+.pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sun-d);background:#ffe7b8;border-radius:20px;padding:2px 9px;margin-bottom:4px}
+.pill.teal{color:var(--teal-d);background:#c9ece6}
+.pill.gray{color:var(--muted);background:#eef1f4}
+.price{color:var(--muted);font-weight:600;font-size:15px}
+.prod p{font-size:15px;margin-top:4px}
+.btn{display:inline-block;margin-top:8px;margin-right:6px;background:var(--blue);color:#fff;text-decoration:none;border-radius:10px;padding:8px 14px;font-size:15px}
+.s2 .btn{background:var(--teal)}
+.btn.ghost{background:#fff;color:var(--blue);border:2px solid var(--blue);padding:6px 12px}
+.why{background:#fff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+.why.sand{background:var(--sand)}
+.rotate{margin-top:12px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:16px}
+.rotate svg{width:28px;height:28px;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.chips span{background:#fff;border-radius:20px;padding:4px 12px;font-size:14px;font-weight:600;color:var(--sun-d)}
+.no{background:#fff;border-left:5px solid var(--coral);border-radius:10px;padding:10px 12px}
+.s4 ul{padding-left:20px}.s4 li{margin-bottom:8px}
+
+.learn{background:#fff;border:1px solid #d6e6f3}
+.learn h3{color:var(--navy)}
+.links{list-style:none}
+.links li{border-top:1px solid #e3edf5}
+.links li:first-child{border-top:0}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 2px;text-decoration:none;color:var(--ink)}
+.links a span b{display:block;color:var(--blue)}
+.links a span small{color:var(--muted);font-weight:400;font-size:14px}
+.links a::after{content:"\2197";color:var(--blue);font-size:20px;flex:none}
+
+.coming{display:grid;gap:14px;margin-bottom:16px}
+.soon{border:2px dashed #b7c9d8;border-radius:16px;padding:18px;background:#fff;text-align:center}
+.soon svg{width:40px;height:40px;margin:0 auto 6px}
+.soon h3{font-size:18px;color:var(--navy)}
+.soon p{color:var(--muted);font-size:15px;margin-top:4px}
+.sectitle{font-size:22px;color:var(--navy);margin:22px 0 10px}
+
+footer{border-top:3px solid var(--sky);margin-top:14px;padding:20px 0 34px;color:var(--muted);font-size:15px;text-align:center}
+footer b{color:var(--navy)}
+footer .small{font-size:13px;margin-top:6px}
+
+@media (max-width:480px){
+  .prod{flex-direction:column;align-items:flex-start;gap:10px}
+  .prod img,.prod.big img{width:100%;height:150px;object-fit:contain}
+  .prod img[alt^="Grayl"]{width:100% !important;height:130px !important}
+  .btn{display:block;text-align:center;margin-right:0}
+}
+@media (min-width:760px){
+  .s2-in{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+  .s2-in .check{margin-top:12px}
+  body{font-size:17px}
+  .hero{padding:48px 0 42px}
+  .hero h1{font-size:40px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid2>.card{margin-bottom:16px}
+  .s1-in{display:grid;grid-template-columns:260px 1fr;gap:18px;align-items:start}
+  .s1-in .check{margin-top:0}
+  .coming{grid-template-columns:1fr 1fr}
+  .card{padding:22px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker"><svg viewBox="0 0 24 24" fill="#ffd27a" aria-hidden="true"><path d="M12 2C8 7 5 10.5 5 14a7 7 0 0 0 14 0c0-3.5-3-7-7-12z"/></svg>Our neighborhood, prepared together</div>
+    <h1>Neighborhood Preparedness Program</h1>
+    <p>Welcome! This is our neighborhood&rsquo;s simple, friendly plan for being ready when life throws a curveball. No fear, no pressure &mdash; just one practical step at a time.</p>
+    <div class="road">
+      <strong>A 3-year plan, one topic each quarter (12 in all)</strong>
+      <div class="dots" aria-label="Quarter 1 of 12"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <small><b>New to the neighborhood?</b> Welcome! Everything we&rsquo;ve covered lives right here, so you can catch up at your own pace.</small>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="qhead"><h2>Quarter 1: Water</h2><span class="now">Current focus</span></div>
+  <p class="lead">Store a week. Purify the rest. Here&rsquo;s your simple checklist.</p>
+
+  <section class="card s1">
+    <div class="sec-h"><div class="num">1</div><h3>Store one week of drinking water</h3></div>
+    <div class="s1-in">
+      <div class="eq">1 gallon &times; per person &times; per day &times; 7 days =<br><span class="big">7 gallons</span> per person
+        <span class="min">Minimum 3 days; 2 weeks is even better.</span>
+      </div>
+      <ul class="check">
+        <li>Family of 4? That&rsquo;s <b>28 gallons</b> &mdash; four 7-gallon containers.</li>
+        <li>Fill with <b>drinking water</b>.</li>
+        <li>Store somewhere <b>cool and dark</b>.</li>
+        <li>Label it <b>&ldquo;Drinking Water&rdquo; + the fill date</b>.</li>
+        <li>Rotate it: the CDC and Ready.gov say <b>every 6 months</b>; <b>once a year</b> is reasonable if it&rsquo;s stored properly (Oregon State University Extension).</li>
+      </ul>
+    </div>
+    <div class="rotate"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd27a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Easy reminder:</b> rotate your water when the clocks change.</span></div>
+    <div class="prod">
+      <img src="aquatainer.jpg" alt="Reliance Aqua-Tainer 7-gallon water container">
+      <div>
+        <span class="pill">&#9733; Recommended</span>
+        <h4>Reliance Aqua-Tainer, 7-gallon</h4>
+        <p>Food-grade and BPA-free, with a built-in spigot. Stacks when empty. About 60 lb full &mdash; still easy to toss in the car.</p>
+        <p>Find it at <b>Walmart, in the camping section</b>, or outdoor retailers.</p>
+        <a class="btn" href="https://relianceoutdoors.com/products/aqua-tainer-4g-15l?variant=36996955242660" target="_blank" rel="noopener">See the product</a><a class="btn ghost" href="https://www.walmart.com/search?q=reliance+aqua-tainer+7+gallon" target="_blank" rel="noopener">Search Walmart</a>
+      </div>
+    </div>
+    <div class="why sand"><b>Why 5&ndash;7 gallon containers instead of one big barrel?</b> They&rsquo;re easier to rotate, and you can take them with you if you ever need to leave.</div>
+  </section>
+
+  <section class="card s2">
+    <div class="sec-h"><div class="num">2</div><h3>One purifier per household</h3></div>
+    <p>Stored water covers the first week. A purifier turns water from rivers, streams and lakes into safe drinking water after that.</p>
+    <div class="s2-in"><div class="prod big">
+      <img src="lifestraw_family.jpg" alt="LifeStraw Family gravity water purifier">
+      <div>
+        <span class="pill teal">&#9733; Our pick</span>
+        <h4>LifeStraw Family</h4>
+        <div class="price">About $69 &middot; check current price</div>
+        <a class="btn" href="https://lifestraw.com/products/lifestraw-family" target="_blank" rel="noopener">See the LifeStraw Family</a>
+      </div>
+    </div>
+    <ul class="check">
+      <li><b>One unit covers the whole family</b> &mdash; hang it up and gravity does the work (about 12 liters an hour).</li>
+      <li><b>Purifier-grade:</b> removes viruses, bacteria and parasites, not just bacteria.</li>
+      <li><b>Lasts a long time:</b> about 4,750 gallons.</li>
+      <li><b>Affordable</b> for most families.</li>
+    </ul></div>
+    <p style="font-size:15px;color:var(--muted)">Good to know: it doesn&rsquo;t remove chemicals, so it&rsquo;s for natural water sources, not pool or polluted water.</p>
+    <div class="prod">
+      <img src="grayl_geopress.png" alt="Grayl GeoPress purifier bottle" style="width:70px;height:110px">
+      <div>
+        <span class="pill gray">Optional go-bag add-on</span>
+        <h4>Grayl GeoPress</h4>
+        <div class="price">About $100</div>
+        <p>A personal purifier bottle that&rsquo;s great for grab-and-go bags.</p>
+        <a class="btn ghost" href="https://grayl.com/products/24oz-geopress-purifier" target="_blank" rel="noopener">See the Grayl GeoPress</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section class="card s3">
+      <div class="sec-h"><div class="num">3</div><h3>Use pools wisely</h3></div>
+      <p>We have lots of pools nearby &mdash; a great resource for <b>non-drinking</b> water:</p>
+      <div class="chips"><span>Flushing toilets</span><span>Cleaning</span><span>Fire suppression</span></div>
+      <div class="no"><b>Don&rsquo;t drink pool water, even filtered.</b> Portable filters can&rsquo;t remove pool salt, stabilizer and other pool chemicals.</div>
+    </section>
+    <section class="card s4">
+      <div class="sec-h"><div class="num">!</div><h3>Know before you drink</h3></div>
+      <ul>
+        <li>Skip ponds that look <b>scummy, green or discolored</b>. Algae toxins aren&rsquo;t removed by filters <b>or</b> boiling.</li>
+        <li>Water with <b>chemicals</b> in it (fuel, flood water) can&rsquo;t be made safe &mdash; find another source.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="card learn">
+    <div class="sec-h"><h3>Learn more from the experts</h3></div>
+    <ul class="links">
+      <li><a href="https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html" target="_blank" rel="noopener"><span><b>How to create an emergency water supply</b><small>CDC</small></span></a></li>
+      <li><a href="https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html" target="_blank" rel="noopener"><span><b>How to find clean water in an emergency</b><small>CDC</small></span></a></li>
+      <li><a href="https://www.ready.gov/water" target="_blank" rel="noopener"><span><b>Water</b><small>Ready.gov (FEMA)</small></span></a></li>
+      <li><a href="https://extension.oregonstate.edu/ask-extension/featured/how-can-i-safely-store-drinking-water-long-term" target="_blank" rel="noopener"><span><b>How can I safely store drinking water long term?</b><small>Oregon State University Extension</small></span></a></li>
+      <li><a href="https://deq.utah.gov/dwq/habs-water-filters" target="_blank" rel="noopener"><span><b>Do backpacking water filters remove harmful algae?</b><small>Utah Department of Environmental Quality</small></span></a></li>
+    </ul>
+  </section>
+
+  <h2 class="sectitle">Coming up</h2>
+  <div class="coming">
+    <div class="soon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#1673b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      <h3>Next quarter&rsquo;s topic coming soon</h3>
+      <p>Each quarter adds one new, doable step. Check back here &mdash; it&rsquo;ll all live on this page.</p>
+    </div>
+    <div class="soon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0f8b8d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg>
+      <h3>Videos coming soon</h3>
+      <p>Short, easy how-to videos made by neighbors, for neighbors.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Questions? Contact <b>Scott Holmes</b> (see the neighborhood directory).</div>
+    <div class="small">Neighborhood Preparedness Program &middot; Quarter 1 of 12</div>
+  </div>
+</footer>
+
+</body>
+</html>
